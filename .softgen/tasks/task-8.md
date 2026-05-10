@@ -1,6 +1,6 @@
 ---
 title: Interactive Map & Mortgage Calculator
-status: in_progress
+status: done
 priority: high
 type: feature
 tags: [map, calculator, homepage]
