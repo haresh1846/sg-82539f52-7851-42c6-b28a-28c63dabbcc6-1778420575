@@ -14,15 +14,15 @@ Foundation setup: design system (colors, fonts, tokens) + database schema for pr
 
 ## Checklist
 - [x] Create task files for all features
-- [ ] Set up color system in globals.css (navy primary, gold accent, warm cream bg)
-- [ ] Configure fonts: EB Garamond for headings, Lora for body
-- [ ] Register custom tokens in tailwind.config.ts
-- [ ] Create database schema: properties table (title, description, price, bedrooms, bathrooms, sqft, location, type, images, featured)
-- [ ] Create saved_properties table (user-property relationship)
-- [ ] Create inquiries table (property inquiries with user details)
-- [ ] Create agents table (profiles with properties relationship)
-- [ ] Apply RLS policies (T2: public read, auth write for saved/inquiries)
-- [ ] Generate TypeScript types
+- [x] Set up color system in globals.css (navy primary, gold accent, warm cream bg)
+- [x] Configure fonts: EB Garamond for headings, Lora for body
+- [x] Register custom tokens in tailwind.config.ts
+- [x] Create database schema: properties table (title, description, price, bedrooms, bathrooms, sqft, location, type, images, featured)
+- [x] Create saved_properties table (user-property relationship)
+- [x] Create inquiries table (property inquiries with user details)
+- [x] Create agents table (profiles with properties relationship)
+- [x] Apply RLS policies (T2: public read, auth write for saved/inquiries)
+- [x] Generate TypeScript types
 
 ## Acceptance
 - Colors render correctly (navy primary, gold accent visible on CTAs)
