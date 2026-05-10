@@ -1,6 +1,6 @@
 ---
 title: Agents Page
-status: todo
+status: in_progress
 priority: medium
 type: feature
 tags: [agents, profiles]

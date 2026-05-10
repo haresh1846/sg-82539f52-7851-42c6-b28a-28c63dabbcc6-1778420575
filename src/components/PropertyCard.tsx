@@ -26,7 +26,7 @@ export function PropertyCard({ property }: PropertyCardProps) {
 
   return (
     <Card className="group overflow-hidden hover:shadow-xl transition-all duration-300">
-      <Link href={`/properties/${property.id}`}>
+      <Link href={`/property/${property.id}`}>
         <div className="relative h-64 overflow-hidden">
           <img
             src={property.images?.[0] || "/placeholder-property.jpg"}
@@ -56,7 +56,7 @@ export function PropertyCard({ property }: PropertyCardProps) {
       </Link>
 
       <CardContent className="p-6">
-        <Link href={`/properties/${property.id}`}>
+        <Link href={`/property/${property.id}`}>
           <div className="space-y-3">
             <div>
               <h3 className="font-serif text-xl font-semibold text-foreground group-hover:text-accent transition-colors">

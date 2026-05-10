@@ -1,9 +1,9 @@
 ---
 title: About & Contact Pages
-status: todo
+status: in_progress
 priority: medium
 type: feature
-tags: [about, contact, forms]
+tags: [about, contact, company]
 created_by: agent
 created_at: 2026-05-10T12:57:45Z
 position: 6

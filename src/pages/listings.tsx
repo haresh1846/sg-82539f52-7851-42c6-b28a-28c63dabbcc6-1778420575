@@ -71,7 +71,7 @@ export default function Listings() {
 
     // Property type filter
     if (propertyType !== "all") {
-      filtered = filtered.filter((p) => p.type === propertyType);
+      filtered = filtered.filter((p) => p.property_type === propertyType);
     }
 
     // Location filter

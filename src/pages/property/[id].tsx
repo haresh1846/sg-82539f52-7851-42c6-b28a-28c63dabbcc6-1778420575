@@ -138,7 +138,7 @@ export default function PropertyDetail() {
     <>
       <SEO
         title={`${property.title} - Skyline Estates`}
-        description={property.description || `Luxury ${property.type} in ${property.location}`}
+        description={property.description || `Luxury ${property.property_type} in ${property.location}`}
       />
       <Navigation />
       <main className="min-h-screen bg-background">
@@ -194,7 +194,7 @@ export default function PropertyDetail() {
 
                   <div className="flex items-center gap-4 mb-6">
                     <Badge variant="secondary" className="text-base px-4 py-2">
-                      {property.type}
+                      {property.property_type}
                     </Badge>
                     {property.status && (
                       <Badge className="bg-accent text-accent-foreground text-base px-4 py-2">
@@ -360,7 +360,7 @@ export default function PropertyDetail() {
                     </div>
                     <div className="flex justify-between">
                       <span className="text-muted-foreground">Type:</span>
-                      <span className="font-medium">{property.type}</span>
+                      <span className="font-medium">{property.property_type}</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-muted-foreground">Status:</span>
