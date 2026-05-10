@@ -1,6 +1,8 @@
 import { Navigation } from "@/components/Navigation";
 import { Hero } from "@/components/Hero";
 import { FeaturedProperties } from "@/components/FeaturedProperties";
+import { PropertyMap } from "@/components/PropertyMap";
+import { MortgageCalculator } from "@/components/MortgageCalculator";
 import { WhyChooseUs } from "@/components/WhyChooseUs";
 import { CTASection } from "@/components/CTASection";
 import { Footer } from "@/components/Footer";
@@ -18,6 +20,8 @@ export default function Home() {
       <main className="pt-20">
         <Hero />
         <FeaturedProperties />
+        <PropertyMap />
+        <MortgageCalculator />
         <WhyChooseUs />
         <CTASection />
       </main>
