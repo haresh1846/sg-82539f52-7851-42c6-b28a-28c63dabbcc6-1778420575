@@ -45,17 +45,17 @@ export default function PropertyDetail() {
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
-    if (id) {
-      fetchProperty();
+    if (id && typeof id === "string") {
+      fetchProperty(id);
     }
   }, [id]);
 
-  const fetchProperty = async () => {
+  const fetchProperty = async (propertyId: string) => {
     setLoading(true);
     const { data, error } = await supabase
       .from("properties")
       .select("*")
-      .eq("id", id)
+      .eq("id", propertyId)
       .single();
 
     if (error) {
