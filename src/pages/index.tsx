@@ -1,12 +1,27 @@
-import React from 'react'
+import { Navigation } from "@/components/Navigation";
+import { Hero } from "@/components/Hero";
+import { FeaturedProperties } from "@/components/FeaturedProperties";
+import { WhyChooseUs } from "@/components/WhyChooseUs";
+import { CTASection } from "@/components/CTASection";
+import { Footer } from "@/components/Footer";
+import { SEO } from "@/components/SEO";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background flex items-center justify-center">
-      <div className="text-center space-y-4">
-        <h1 className="text-4xl font-bold text-foreground">Hello World</h1>
-        <p className="text-lg text-muted-foreground">This is going to be your softgen app, start by describing your project.</p>
-      </div>
-    </main>
-  )
+    <>
+      <SEO
+        title="Skyline Estates - Luxury Real Estate & Premium Properties"
+        description="Discover exclusive luxury estates, penthouses, and villas. Browse premium properties curated for discerning clients."
+        image="/og-image.png"
+      />
+      <Navigation />
+      <main className="pt-20">
+        <Hero />
+        <FeaturedProperties />
+        <WhyChooseUs />
+        <CTASection />
+      </main>
+      <Footer />
+    </>
+  );
 }

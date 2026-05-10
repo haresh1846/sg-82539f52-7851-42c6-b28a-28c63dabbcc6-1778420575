@@ -1,6 +1,6 @@
 ---
 title: Homepage & Navigation
-status: todo
+status: in_progress
 priority: high
 type: feature
 tags: [homepage, navigation, hero]

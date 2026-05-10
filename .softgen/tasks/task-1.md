@@ -1,6 +1,6 @@
 ---
 title: Design System & Database Setup
-status: in_progress
+status: done
 priority: urgent
 type: chore
 tags: [foundation, design, database]
