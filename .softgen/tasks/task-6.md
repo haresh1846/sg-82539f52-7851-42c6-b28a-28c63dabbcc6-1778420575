@@ -1,6 +1,6 @@
 ---
 title: About & Contact Pages
-status: in_progress
+status: done
 priority: medium
 type: feature
 tags: [about, contact, company]
@@ -13,10 +13,10 @@ position: 6
 Company information and contact form pages.
 
 ## Checklist
-- [ ] About page: company story, mission/vision, team section, values, achievements
-- [ ] Contact page: contact form (name, email, subject, message), office locations (3 locations with address, phone, email), map mockup
-- [ ] Contact form submission to inquiries table
-- [ ] Success/error states
+- [x] About page: company story, mission/vision, team section, values, achievements
+- [x] Contact page: contact form (name, email, subject, message), office locations (3 locations with address, phone, email), map mockup
+- [x] Contact form submission to inquiries table
+- [x] Success/error states
 
 ## Acceptance
 - About page tells compelling brand story
