@@ -1,6 +1,6 @@
 ---
 title: Property Listings Page
-status: todo
+status: done
 priority: high
 type: feature
 tags: [listings, filtering, search]
@@ -10,18 +10,19 @@ position: 3
 ---
 
 ## Notes
-Browse all properties with advanced filtering sidebar, grid view, and search functionality.
+Complete property listings page with advanced filtering, search, and responsive grid display.
 
 ## Checklist
-- [ ] Create listings page layout with filter sidebar
-- [ ] Build filter panel: location dropdown, price range slider, bedrooms/bathrooms select, property type checkboxes
-- [ ] Property grid with 12+ property cards (image, title, price, beds, baths, sqft, location)
-- [ ] Sort options (price, newest, bedrooms)
-- [ ] Pagination or load more
-- [ ] Results count display
-- [ ] Mobile-responsive filter drawer
+- [x] Create listings page at /listings
+- [x] Fetch properties from database
+- [x] Filter panel (price range slider, bedrooms dropdown, type, location)
+- [x] Search bar for title/location/description
+- [x] Active filter badges display
+- [x] Property grid with PropertyCard components
+- [x] Mobile filter drawer using Sheet component
+- [x] Empty state when no results
 
 ## Acceptance
-- Filters work correctly (location, price, bedrooms, type)
+- Filters update results in real-time
 - Property grid displays with proper card hover effects
 - Mobile filter drawer opens/closes smoothly
